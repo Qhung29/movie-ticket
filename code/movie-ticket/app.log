@@ -1,0 +1,122 @@
+[07:47:58 17/02/2025] [ERROR]  Cannot add or update a child row: a foreign key constraint fails (`cinema`.`taikhoan`, CONSTRAINT `TaiKhoan_ibfk_1` FOREIGN KEY (`MaNguoiDung`) REFERENCES `nguoidung` (`MaNguoiDung`) ON DELETE CASCADE ON UPDATE CASCADE)
+[07:48:05 17/02/2025] [ERROR]  Cannot add or update a child row: a foreign key constraint fails (`cinema`.`taikhoan`, CONSTRAINT `TaiKhoan_ibfk_1` FOREIGN KEY (`MaNguoiDung`) REFERENCES `nguoidung` (`MaNguoiDung`) ON DELETE CASCADE ON UPDATE CASCADE)
+[04:06:45 24/03/2025] [ERROR]  Booking data not found
+[11:03:58 17/07/2025] [INFO]  Momo signature: 0343989b48bf0f800c7448e884511a0d58450acb6f2d9322a6813a6000d53daf
+[11:04:01 17/07/2025] [INFO]  ===================New Momo Payment===================
+[11:04:01 17/07/2025] [INFO]  Body: {"partnerCode":"MOMOBKUN20180529","partnerName":"Pixel Cinema","storeId":"PIXEL_CINEMA","requestId":"W5S-xfPnMLOo5mTYWgGL1","amount":"140010","orderId":"SshfaWlrbvaNwv_Hggvgg","orderInfo":"Thanh to\u00e1n v\u00e9 xem phim","redirectUrl":"http:\/\/localhost:8000\/pay\/callback\/momo","ipnUrl":"http:\/\/localhost:8000\/pay\/callback\/momo\/ipn","lang":"vi","extraData":"","requestType":"captureWallet","signature":"0343989b48bf0f800c7448e884511a0d58450acb6f2d9322a6813a6000d53daf"}
+[11:04:01 17/07/2025] [INFO]  Momo create payment response: {"partnerCode":"MOMOBKUN20180529","orderId":"SshfaWlrbvaNwv_Hggvgg","requestId":"W5S-xfPnMLOo5mTYWgGL1","amount":140010,"responseTime":1752743036642,"message":"Th\u00e0nh c\u00f4ng.","resultCode":0,"payUrl":"https:\/\/test-payment.momo.vn\/v2\/gateway\/pay?t=TU9NT0JLVU4yMDE4MDUyOXxTc2hmYVdscmJ2YU53dl9IZ2d2Z2c&s=2c7dd97e788748246c70cbc5bf968153c732bb582c3b23dd038fdff54024de92","deeplink":"momo:\/\/app?action=payWithApp&isScanQR=false&serviceType=app&sid=TU9NT0JLVU4yMDE4MDUyOXxTc2hmYVdscmJ2YU53dl9IZ2d2Z2c&v=3.0","qrCodeUrl":"00020101021226110007vn.momo38630010A000000727013300069710250119PMC25198000000000410208QRIBFTTA530370454061400105802VN62450515MMTyNUdEO7NrrQR0822Thanh toan ve xem phim6304051E","applink":"https:\/\/test-applinks.momo.vn\/payment\/v2?action=payWithApp&isScanQR=false&serviceType=app&sid=TU9NT0JLVU4yMDE4MDUyOXxTc2hmYVdscmJ2YU53dl9IZ2d2Z2c&v=3.0&deeplinkCallback=http%3A%2F%2Flocalhost%3A8000%2Fpay%2Fcallback%2Fmomo&callBackUrl=http%3A%2F%2Flocalhost%3A8000%2Fpay%2Fcallback%2Fmomo","deeplinkMiniApp":"momo:\/\/app?action=payWithApp&isScanQR=false&serviceType=miniapp&sid=TU9NT0JLVU4yMDE4MDUyOXxTc2hmYVdscmJ2YU53dl9IZ2d2Z2c&v=3.0","signature":"f55ace8738ebf71978acac7434b93947d52e2d4ac81e57fed8c2da862c7c5dbc"}
+[11:04:01 17/07/2025] [INFO]  =====================================================
+[11:14:04 17/07/2025] [INFO]  Momo callback signature: 3fcf8949c91158c881cfca0be9699c29fced8d3ee51c19427555b72cdbf6d10c
+[11:14:04 17/07/2025] [INFO]  Momo callback signature matched : 3fcf8949c91158c881cfca0be9699c29fced8d3ee51c19427555b72cdbf6d10c
+[11:15:03 17/07/2025] [ERROR]  Booking data not found
+[11:15:18 17/07/2025] [INFO]  ZaloPay order: app_id=2553&app_time=1752743718607&app_trans_id=250717_30p_6BSxoeZEFtwYBg6mP&app_user=demo&item=%5B%5D&embed_data=%7B%22redirecturl%22%3A%22http%3A%5C%2F%5C%2Flocalhost%3A8000%5C%2Fpay%5C%2Fcallback%5C%2Fzalopay%22%7D&amount=130010&description=Thanh+to%C3%A1n+cho+%C4%91%C6%A1n+h%C3%A0ng+30p_6BSxoeZEFtwYBg6mP&bank_code=&mac=162c60e3da9ce8d5a048b8497b589ce5b267cd3e57828c74ff64f902ffb9ea71
+[11:25:49 17/07/2025] [INFO]  ZaloPay order: app_id=2553&app_time=1752744349877&app_trans_id=250717_FBegdN3d05m3rVtsXJ0jF&app_user=demo&item=%5B%5D&embed_data=%7B%22redirecturl%22%3A%22http%3A%5C%2F%5C%2Flocalhost%3A8000%5C%2Fpay%5C%2Fcallback%5C%2Fzalopay%22%7D&amount=10000&description=Thanh+to%C3%A1n+cho+%C4%91%C6%A1n+h%C3%A0ng+FBegdN3d05m3rVtsXJ0jF&bank_code=&mac=7aacb233dc00a5f745f451e00515daf50a707bd56f695c927e670060809f9c32
+[11:27:04 17/07/2025] [INFO]  ZaloPay order: app_id=2553&app_time=1752744424428&app_trans_id=250717_dmJq1Wyt1S9amKKIN7ney&app_user=demo&item=%5B%5D&embed_data=%7B%22redirecturl%22%3A%22http%3A%5C%2F%5C%2Flocalhost%3A8000%5C%2Fpay%5C%2Fcallback%5C%2Fzalopay%22%7D&amount=1&description=Thanh+to%C3%A1n+cho+%C4%91%C6%A1n+h%C3%A0ng+dmJq1Wyt1S9amKKIN7ney&bank_code=&mac=ebca35fbb7c6ec37e2d19033da8ea7d54d2343c8255ece7f6f6f30fb77627ae0
+[11:40:10 17/07/2025] [ERROR]  Booking data not found
+[11:41:08 17/07/2025] [ERROR]  Booking data not found
+[11:41:37 17/07/2025] [INFO]  Momo signature: 96cfec26e728a0cc67e9824812a248ba07732ba782b481b8734ba3cc57a67135
+[11:41:38 17/07/2025] [ERROR]  Client error: `POST https://test-payment.momo.vn/v2/gateway/api/create` resulted in a `400 Bad Request` response:
+{"responseTime":1752745294281,"message":"Yêu cầu bị từ chối vì số tiền giao dịch nhỏ hơn số tiền  (truncated...)
+
+[11:41:38 17/07/2025] [ERROR]  #0 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\TaskQueue.php(52): GuzzleHttp\Promise\Promise::GuzzleHttp\Promise\{closure}()
+#4 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(251): GuzzleHttp\Promise\TaskQueue->run(true)
+#5 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(227): GuzzleHttp\Promise\Promise->invokeWaitFn()
+#6 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(272): GuzzleHttp\Promise\Promise->waitIfPending()
+#7 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(229): GuzzleHttp\Promise\Promise->invokeWaitList()
+#8 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(69): GuzzleHttp\Promise\Promise->waitIfPending()
+#9 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Promise\Promise->wait()
+#10 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://test-pa...', Array)
+#11 C:\Users\Admin\Downloads\code\code\movie-ticket\app\services\payments\MomoStrategy.php(52): GuzzleHttp\Client->post('https://test-pa...', Array)
+#12 C:\Users\Admin\Downloads\code\code\movie-ticket\app\controllers\CheckoutController.php(104): App\Services\Payments\MomoPaymentStrategy->createPayment('ZEqq0_BP-P-zxlv...', '1', 'Thanh to\xC3\xA1n v\xC3\xA9...')
+#13 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(90): CheckoutController::createPayUrl()
+#14 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(63): Router::match('/thanh-toan', 'POST')
+#15 C:\Users\Admin\Downloads\code\code\movie-ticket\index.php(17): Router::dispatch()
+#16 {main}
+[11:42:24 17/07/2025] [INFO]  Momo signature: e36b42a0e3f46347c8b4f4baf94575fb8b68f00e0d54658615df5afe482cf991
+[11:42:24 17/07/2025] [ERROR]  Client error: `POST https://test-payment.momo.vn/v2/gateway/api/create` resulted in a `400 Bad Request` response:
+{"responseTime":1752745340855,"message":"Yêu cầu bị từ chối vì số tiền giao dịch nhỏ hơn số tiền  (truncated...)
+
+[11:42:24 17/07/2025] [ERROR]  #0 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\TaskQueue.php(52): GuzzleHttp\Promise\Promise::GuzzleHttp\Promise\{closure}()
+#4 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(251): GuzzleHttp\Promise\TaskQueue->run(true)
+#5 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(227): GuzzleHttp\Promise\Promise->invokeWaitFn()
+#6 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(272): GuzzleHttp\Promise\Promise->waitIfPending()
+#7 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(229): GuzzleHttp\Promise\Promise->invokeWaitList()
+#8 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(69): GuzzleHttp\Promise\Promise->waitIfPending()
+#9 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Promise\Promise->wait()
+#10 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://test-pa...', Array)
+#11 C:\Users\Admin\Downloads\code\code\movie-ticket\app\services\payments\MomoStrategy.php(52): GuzzleHttp\Client->post('https://test-pa...', Array)
+#12 C:\Users\Admin\Downloads\code\code\movie-ticket\app\controllers\CheckoutController.php(104): App\Services\Payments\MomoPaymentStrategy->createPayment('ZEqq0_BP-P-zxlv...', '1', 'Thanh to\xC3\xA1n v\xC3\xA9...')
+#13 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(90): CheckoutController::createPayUrl()
+#14 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(63): Router::match('/thanh-toan', 'POST')
+#15 C:\Users\Admin\Downloads\code\code\movie-ticket\index.php(17): Router::dispatch()
+#16 {main}
+[11:42:34 17/07/2025] [INFO]  Momo signature: 137a67e38b928ff971d8dc8fd952de82c8e883a1c5c366e3cb45c2caee699fc4
+[11:42:34 17/07/2025] [ERROR]  Client error: `POST https://test-payment.momo.vn/v2/gateway/api/create` resulted in a `400 Bad Request` response:
+{"responseTime":1752745350539,"message":"Yêu cầu bị từ chối vì số tiền giao dịch nhỏ hơn số tiền  (truncated...)
+
+[11:42:34 17/07/2025] [ERROR]  #0 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\TaskQueue.php(52): GuzzleHttp\Promise\Promise::GuzzleHttp\Promise\{closure}()
+#4 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(251): GuzzleHttp\Promise\TaskQueue->run(true)
+#5 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(227): GuzzleHttp\Promise\Promise->invokeWaitFn()
+#6 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(272): GuzzleHttp\Promise\Promise->waitIfPending()
+#7 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(229): GuzzleHttp\Promise\Promise->invokeWaitList()
+#8 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(69): GuzzleHttp\Promise\Promise->waitIfPending()
+#9 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Promise\Promise->wait()
+#10 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://test-pa...', Array)
+#11 C:\Users\Admin\Downloads\code\code\movie-ticket\app\services\payments\MomoStrategy.php(52): GuzzleHttp\Client->post('https://test-pa...', Array)
+#12 C:\Users\Admin\Downloads\code\code\movie-ticket\app\controllers\CheckoutController.php(104): App\Services\Payments\MomoPaymentStrategy->createPayment('ZEqq0_BP-P-zxlv...', '1', 'Thanh to\xC3\xA1n v\xC3\xA9...')
+#13 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(90): CheckoutController::createPayUrl()
+#14 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(63): Router::match('/thanh-toan', 'POST')
+#15 C:\Users\Admin\Downloads\code\code\movie-ticket\index.php(17): Router::dispatch()
+#16 {main}
+[11:42:54 17/07/2025] [INFO]  Momo signature: e5facd24fb08f922aa328ff198b7ce5a96dcd8b07f7243b5cdbea75ccec64b3e
+[11:42:54 17/07/2025] [ERROR]  Client error: `POST https://test-payment.momo.vn/v2/gateway/api/create` resulted in a `400 Bad Request` response:
+{"responseTime":1752745370646,"message":"Yêu cầu bị từ chối vì số tiền giao dịch nhỏ hơn số tiền  (truncated...)
+
+[11:42:54 17/07/2025] [ERROR]  #0 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\TaskQueue.php(52): GuzzleHttp\Promise\Promise::GuzzleHttp\Promise\{closure}()
+#4 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(251): GuzzleHttp\Promise\TaskQueue->run(true)
+#5 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(227): GuzzleHttp\Promise\Promise->invokeWaitFn()
+#6 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(272): GuzzleHttp\Promise\Promise->waitIfPending()
+#7 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(229): GuzzleHttp\Promise\Promise->invokeWaitList()
+#8 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(69): GuzzleHttp\Promise\Promise->waitIfPending()
+#9 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Promise\Promise->wait()
+#10 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://test-pa...', Array)
+#11 C:\Users\Admin\Downloads\code\code\movie-ticket\app\services\payments\MomoStrategy.php(52): GuzzleHttp\Client->post('https://test-pa...', Array)
+#12 C:\Users\Admin\Downloads\code\code\movie-ticket\app\controllers\CheckoutController.php(104): App\Services\Payments\MomoPaymentStrategy->createPayment('GXdziIEBFlB7bw1...', '22', 'Thanh to\xC3\xA1n v\xC3\xA9...')
+#13 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(90): CheckoutController::createPayUrl()
+#14 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(63): Router::match('/thanh-toan', 'POST')
+#15 C:\Users\Admin\Downloads\code\code\movie-ticket\index.php(17): Router::dispatch()
+#16 {main}
+[11:43:08 17/07/2025] [INFO]  ZaloPay order: app_id=2553&app_time=1752745388581&app_trans_id=250717_GXdziIEBFlB7bw1g4G8LR&app_user=demo&item=%5B%5D&embed_data=%7B%22redirecturl%22%3A%22http%3A%5C%2F%5C%2Flocalhost%3A8000%5C%2Fpay%5C%2Fcallback%5C%2Fzalopay%22%7D&amount=22&description=Thanh+to%C3%A1n+cho+%C4%91%C6%A1n+h%C3%A0ng+GXdziIEBFlB7bw1g4G8LR&bank_code=&mac=4c7413f2145097dfdc4efbb7c0dc3cb0fea5fbbaae28eb245ee7a08ef43c038c
+[11:44:16 17/07/2025] [INFO]  Momo signature: 8ca0539b4bb857262e2ae6fc68d07e4d85d6a4c69a7b8f5569cc1a05a23fea0f
+[11:44:17 17/07/2025] [ERROR]  Client error: `POST https://test-payment.momo.vn/v2/gateway/api/create` resulted in a `400 Bad Request` response:
+{"responseTime":1752745452958,"message":"Yêu cầu bị từ chối vì số tiền giao dịch nhỏ hơn số tiền  (truncated...)
+
+[11:44:17 17/07/2025] [ERROR]  #0 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\TaskQueue.php(52): GuzzleHttp\Promise\Promise::GuzzleHttp\Promise\{closure}()
+#4 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(251): GuzzleHttp\Promise\TaskQueue->run(true)
+#5 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(227): GuzzleHttp\Promise\Promise->invokeWaitFn()
+#6 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(272): GuzzleHttp\Promise\Promise->waitIfPending()
+#7 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(229): GuzzleHttp\Promise\Promise->invokeWaitList()
+#8 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\promises\src\Promise.php(69): GuzzleHttp\Promise\Promise->waitIfPending()
+#9 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Promise\Promise->wait()
+#10 C:\Users\Admin\Downloads\code\code\movie-ticket\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://test-pa...', Array)
+#11 C:\Users\Admin\Downloads\code\code\movie-ticket\app\services\payments\MomoStrategy.php(52): GuzzleHttp\Client->post('https://test-pa...', Array)
+#12 C:\Users\Admin\Downloads\code\code\movie-ticket\app\controllers\CheckoutController.php(104): App\Services\Payments\MomoPaymentStrategy->createPayment('GXdziIEBFlB7bw1...', '22', 'Thanh to\xC3\xA1n v\xC3\xA9...')
+#13 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(90): CheckoutController::createPayUrl()
+#14 C:\Users\Admin\Downloads\code\code\movie-ticket\core\Router.php(63): Router::match('/thanh-toan', 'POST')
+#15 C:\Users\Admin\Downloads\code\code\movie-ticket\index.php(17): Router::dispatch()
+#16 {main}
